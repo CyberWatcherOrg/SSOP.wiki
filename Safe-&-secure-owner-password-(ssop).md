@@ -26,8 +26,8 @@ Centralizar la estandarización y la identificación biometrica del usuario en u
 
 Para mostrar nuestra idea, realizaremos una aplicación prototipo donde realizaremos 3 casos de uso:
 
-Pagar un producto o servicio utilizando los 3 componentes que indicamos anteriormente (dispositivo, código y biometria).
-Identificar a un usuario y que el usuario firme un documento administrativo.
-En caso de robo de identidad, el propio usuario puede gestionar el bloqueo de sus datos biometricos.
+* Pagar un producto o servicio utilizando los 3 componentes que indicamos anteriormente (dispositivo, código y biometria).
+* Identificar a un usuario y que el usuario firme un documento administrativo.
+* En caso de robo de identidad, el propio usuario puede gestionar el bloqueo de sus datos biometricos.
 
 Como recursos, contaremos con un lector de huella digital (por determinar si debe incluir panel númerico con display), y un terminal movil así como un ordenador que realizará las funciones de servidor centralizado.
