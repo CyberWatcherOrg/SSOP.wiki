@@ -1,5 +1,9 @@
 Trabajo de documentación: Enlaces y recursos
 
+**Competencia**
+* CL@VE: Sistema de identificación de la Administración Pública
+* YOTI (http://www.yoti.com): Servicio de gestión de la identidad digital (muy nosotros)
+
 **Java Decompiler**
 *   http://jd.benow.ca
 
