@@ -1,5 +1,8 @@
 Trabajo de documentación: Enlaces y recursos
 
+**WebAuthn**
+* Proyecto FIDO (https://fidoalliance.org/fido2/): Contribuye con la W3C para crear Webauthn. Igual tiene recursos interesantes
+
 **Competencia**
 * CL@VE: Sistema de identificación de la Administración Pública
 * YOTI (http://www.yoti.com): Servicio de gestión de la identidad digital (muy nosotros)
