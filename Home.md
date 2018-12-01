@@ -3,7 +3,7 @@
 SSOP (Safe & Secure Owner Password) is a platform that aims to be a authentication platform for third party websites to identify and authenticate their users.
 Additionally, when needed, websites can access additional information about users who can manage which data is shared during the login process.
 
-![SSOP Workflow](https://i.imgur.com/m7bpgqL.png)
+![SSOP Workflow](https://i.imgur.com/RaPm50A.png)
 
 # How to get started
 
